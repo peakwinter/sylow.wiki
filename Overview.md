@@ -20,6 +20,12 @@ A Device is any client application that is registered with the server, and that 
 
 A physical device can actually be multiple Sylow Devices: a smartphone with one social media app and a second photo gallery app counts as two devices. That's because devices are actually OAuth2 clients that can each have specific permissions or be independently revoked as necessary.
 
+### Schemas
+
+Schemas represent versioned definitions of documents and all their associated fields. These schemas are used to validate documents as they are exchanged between servers, in order to standardize expected behaviours. Servers must adhere to a particular defined schema when transmitting information to another server. Sylow schemas are defined using the JSON Schema standards, and as such they can also reference other schemas and add their own fields through nesting or inheritance if necessary.
+
+Sylow comes with some built-in schemas, including for social media statuses, photos, general files, essays (blog posts) and more. Custom schemas can also be used by referencing an externally-hosted JSON Schema. A Sylow server will then look up this externally-hosted schema and use it for validating incoming documents. Servers can be set to allow or refuse custom schemas as the server operator sees fit.
+
 ### Authentication
 
 Authentication with Sylow happens in three ways:
