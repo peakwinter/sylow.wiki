@@ -12,7 +12,7 @@ An entity is an account that is created on behalf of the user, which is used to 
 
 Each entity has one server that they are registered with, and that acts as the authoritative server for that user. For example, an entity `bob` is registered with a Sylow server at `coolserver.biz`, and so `coolserver.biz` is the authoritative server for `bob`. Anytime Bob creates, retrieves, updates or deletes data, he does so from his authoritative server first before it is propagated across the rest of the network.
 
-Entities are also first-class documents that can be shared across servers. In this way, one can send records of certain entities and create relationships between them. For example, when Bob follows Joe using a Sylow-powered social media app, Joe's server sends Bob's server a copy of Joe's entity as a document, which contains Joe's profile as well as Joe's public key, which Bob can use to encrypt documents to send Joe's way.
+Entities are also first-class documents that can be shared across servers. In this way, one can send records of certain entities and create relationships between them. For example, when Joe follows Bob using a Sylow-powered social media app, Joe's server sends Bob's server a copy of Joe's entity as a document, which contains Joe's profile as well as Joe's public key, which Bob's devices can use to encrypt documents to send Joe's way.
 
 ### Devices
 
